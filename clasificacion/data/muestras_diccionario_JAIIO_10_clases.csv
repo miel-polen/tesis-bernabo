@@ -1,0 +1,36 @@
+glass,usage,family,species
+185,test,Fabaceae,Lotus
+20,train,Fabaceae,Lotus
+229,train,Fabaceae,Lotus
+242,train,Fabaceae,Lotus
+168,train,Fabaceae,Trifolium pratense
+201,train,Fabaceae,Trifolium pratense
+256,test,Fabaceae,Trifolium pratense
+412,train,Fabaceae,Trifolium pratense
+d337,train,Fabaceae,Trifolium pratense
+392,train,Rhamnaceae,Scutia buxifolia
+404,test,Rhamnaceae,Scutia buxifolia
+407,train,Rhamnaceae,Scutia buxifolia
+266,train,Asteraceae,Helianthus annus
+299,test,Asteraceae,Helianthus annus
+153,train,Asteraceae,Solidago chilensis
+247,test,Asteraceae,Solidago chilensis
+354,train,Asteraceae,Solidago chilensis
+144,test,Oleaceae,Ligustrum lucidum
+148,train,Oleaceae,Ligustrum lucidum
+175,train,Oleaceae,Ligustrum lucidum
+010b,train,Calyceraceae,Acicarpha tribuloides
+094b,test,Calyceraceae,Acicarpha tribuloides
+339,train,Calyceraceae,Acicarpha tribuloides
+4,train,Boraginaceae,Echium plantagineum
+174,test,Boraginaceae,Echium plantagineum
+276,train,Boraginaceae,Echium plantagineum
+302,train,Boraginaceae,Echium plantagineum
+409,train,Boraginaceae,Echium plantagineum
+064b,train,Salicaceae,Salix
+305,test,Salicaceae,Salix
+385,train,Salicaceae,Salix
+27,train,Asteraceae,Cirsium vulgare
+194,train,Asteraceae,Cirsium vulgare
+216,test,Asteraceae,Cirsium vulgare
+281,train,Asteraceae,Helianthus annus 
